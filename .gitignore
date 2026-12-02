@@ -1,0 +1,21 @@
+# Maven derleme çıktıları
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Gradle (Android tarafı için, ileride)
+.gradle/
+build/
+local.properties
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+
+# Gizli bilgiler ve loglar (ASLA commit'lenmez)
+.env
+*.env
+*.log
